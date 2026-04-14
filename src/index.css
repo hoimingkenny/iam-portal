@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  /* Dark theme - matches sessions-page aesthetic */
+  --color-bg: hsl(222.2 84% 4.9%);
+  --color-surface: hsl(217.2 32.6% 9%);
+  --color-surface-2: hsl(217.2 32.6% 17.5%);
+  --color-border: hsl(217.2 32.6% 27.5%);
+  --color-primary: hsl(217.2 91.2% 59.8%);
+  --color-accent: hsl(142.1 76.2% 36.3%);
+  --color-warning: hsl(38 92.2% 50.2%);
+  --color-danger: hsl(0 84.2% 60.2%);
+  --color-text: hsl(210 40% 98%);
+  --color-text-muted: hsl(215.4 16.3% 56.9%);
+
+  /* Aliases for shadcn-style components */
+  --color-background: var(--color-bg);
+  --color-foreground: var(--color-text);
+  --color-card: var(--color-surface);
+  --color-card-foreground: var(--color-text);
+  --color-popover: var(--color-surface);
+  --color-popover-foreground: var(--color-text);
+  --color-primary-foreground: hsl(0 0% 100%);
+  --color-secondary: var(--color-surface-2);
+  --color-secondary-foreground: var(--color-text);
+  --color-muted: var(--color-surface-2);
+  --color-muted-foreground: var(--color-text-muted);
+  --color-accent-foreground: var(--color-text);
+  --color-destructive: var(--color-danger);
+  --color-destructive-foreground: hsl(0 0% 100%);
+  --color-input: var(--color-surface-2);
+  --color-ring: var(--color-primary);
+  --radius: 0.5rem;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.5;
+}
+
+/* Fira Code for data display */
+.font-mono {
+  font-family: 'Fira Code', monospace;
+}
